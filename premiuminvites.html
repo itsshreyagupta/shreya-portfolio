@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PremiumInvites Gallery – Shreya Gupta</title>
+
+  <!-- ✅ Use the same main stylesheet and fonts -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+
+  <style>
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      z-index: -3;
+    }
+    .global-background-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -2;
+      opacity: 0.2;
+    }
+    /* Optional small tweak for spacing */
+    main {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .gallery-item img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      margin-bottom: 0.8rem;
+    }
+    .gallery-item h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      margin: 0.4rem 0 0.2rem;
+    }
+    .gallery-item p {
+      font-size: 0.95rem;
+      color: #ddd;
+    }
+    .back-btn {
+      text-align: center;
+      margin-top: 3rem;
+    }
+    .back-btn a.btn {
+      text-decoration: none;
+      padding: 0.7rem 1.5rem;
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .back-btn a.btn:hover {
+      background: rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Background video (same as main site) -->
+  <video class="global-background-video" autoplay muted loop playsinline>
+    <source src="images/background full vedio.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- ✅ Header / Navigation -->
+  <header>
+    <nav>
+      <h1>Shreya Gupta</h1>
+      <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#notable">Projects</a></li>
+        <li><a href="index.html#technical">Technical</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ✅ Page Heading -->
+  <section class="hero">
+    <h2>PremiumInvites Gallery</h2>
+    <p>| Beautiful Invitations & Creative Event Designs |</p>
+  </section>
+
+  <!-- ✅ Gallery Section -->
+  <main>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://drive.google.com/thumbnail?id=1WyJEkKDAwsV0zpmyPHmadioMqJ2qBoYa&sz=w1000" alt="Wedding Invite" />
+        <h3>Logo Design</h3>
+        <p>Pastel-themed invite for a traditional Hindu wedding.</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://drive.google.com/thumbnail?id=1JK596AP4l6mN_OgyQrt5CPkNI9CtXkHw&sz=w1000" alt="Birthday Invitation" />
+        <h3>Birthday Bash Invite</h3>
+        <p>Fun and vibrant design for a kid's birthday party.</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://drive.google.com/thumbnail?id=1xu4DVffulpQSt_KbmYO0Quh3dxcHNnAt&sz=w1000" alt="Engagement Card" />
+        <h3>Engagement Card</h3>
+        <p>Classy invite with gold accents for a ring ceremony.</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://drive.google.com/thumbnail?id=1cvIcXyQP81jxERh2Hzq7DcZD5sp7mL7U&sz=w1000" alt="Reception Invite" />
+        <h3>Reception Ceremony</h3>
+        <p>Elegant and minimal invite with floral borders.</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://drive.google.com/thumbnail?id=1xDynK874D2wovRZWuz3bJ3Rgo6zMTxsO&sz=w1000" alt="Festival Invite" />
+        <h3>Festive Celebration</h3>
+        <p>Colorful invite for Diwali celebration at home.</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://drive.google.com/thumbnail?id=1mRH2sK-y7cysQF2iE2PsptTZelDkyU6r&sz=w1000" alt="Baby Shower Invite" />
+        <h3>Baby Shower Invite</h3>
+        <p>Soft tones and illustrations for a sweet baby shower.</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://drive.google.com/thumbnail?id=1Ah8rhBYTb5bCrJFIgHj5hWeJPn2HvEHS&sz=w1000" alt="Traditional Wedding" />
+        <h3>Traditional Wedding Invite</h3>
+        <p>Rich colors and patterns for a grand Indian wedding.</p>
+      </div>
+    </div>
+
+    <div class="back-btn">
+      <a href="index.html" class="btn">← Back to Portfolio</a>
+    </div>
+  </main>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <div class="footer-content">
+      <p class="footer-tagline">Thank you for exploring my invitations!</p>
+
+      <div class="footer-links">
+        <a href="index.html#about">About</a> |
+        <a href="index.html#notable">Projects</a> |
+        <a href="index.html#technical">Tech</a> |
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://linkedin.com/in/shreya-gupta-756363231" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://instagram.com/exploreindia" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/919131648921" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+
+      <a href="#top" class="back-to-top">↑ Back to Top</a>
+      <p class="copyright">&copy; <span id="year"></span> Shreya Gupta. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- AOS (if you want fade-in effects like main site) -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

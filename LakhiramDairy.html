@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lakhiram Dairy Farm – Shreya Gupta</title>
+
+  <!-- ✅ Same fonts & styles -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* === Layout Overrides for Gallery === */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      z-index: -3;
+    }
+    .global-background-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -2;
+      opacity: 0.25;
+    }
+    main {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+      color: #f5f5f5;
+    }
+    h2.section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin: 3rem 0 1.5rem;
+      border-bottom: 2px solid rgba(255,255,255,0.2);
+      padding-bottom: .5rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+    }
+    .gallery-item img,
+    .gallery-item video {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      margin-bottom: 0.8rem;
+      background: #111;
+    }
+    .gallery-item h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      margin: 0.3rem 0 0.2rem;
+    }
+    .gallery-item p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+    .back-btn {
+      text-align: center;
+      margin: 4rem 0 2rem;
+    }
+    .back-btn a.btn {
+      text-decoration: none;
+      padding: 0.7rem 1.5rem;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .back-btn a.btn:hover {
+      background: rgba(255,255,255,0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Background video -->
+  <video class="global-background-video" autoplay muted loop playsinline>
+    <source src="images/background full vedio.mp4" type="video/mp4" />
+  </video>
+
+  <!-- ✅ Header / Navigation -->
+  <header>
+    <nav>
+      <h1>Shreya Gupta</h1>
+      <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#notable">Projects</a></li>
+        <li><a href="index.html#technical">Technical</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ✅ Hero -->
+  <section class="hero">
+    <h2>Lakhiram Dairy Farm</h2>
+    <p>| Branding • Social Media • Reels • Promotions |</p>
+  </section>
+
+  <main>
+
+    <!-- 🌟 BRANDING / POSTERS -->
+    <h2 class="section-title">Branding & Posters</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/Lakhiramdairy/Lakhiram Dairy Farm.png" alt="Main Brand Poster">
+        <h3>Main Brand Poster</h3>
+        <p>Flagship poster showcasing Lakhiram Dairy Farm identity.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/Lakhiramdairy/Lakhiramdairy.png" alt="Logo Poster">
+        <h3>Logo / Branding</h3>
+        <p>Core brand identity poster for marketing campaigns.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/Lakhiramdairy/dairy farm.jpg" alt="Dairy Farm Poster">
+        <h3>Dairy Farm Poster</h3>
+        <p>Poster highlighting fresh and organic dairy products.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/Lakhiramdairy/White and Yellow Clean and Bold Milk Product Instagram Post.png" alt="Milk Product Post">
+        <h3>Milk Product Post</h3>
+        <p>Bright yellow & white design for milk awareness.</p>
+      </div>
+    </div>
+
+    <!-- 🌟 INSTAGRAM POSTS -->
+    <h2 class="section-title">Instagram & Social Media</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/Lakhiramdairy/Blue Modern Obstetrical Care Instagram Post.png" alt="Blue Modern Post">
+        <h3>Instagram Post</h3>
+        <p>Clean modern design promoting dairy care products.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/Lakhiramdairy/insta post comming sson.png" alt="Coming Soon">
+        <h3>Coming Soon Post</h3>
+        <p>Teaser design for upcoming dairy launches.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/Lakhiramdairy/insta post lakhiram.png" alt="Instagram Promotion">
+        <h3>Instagram Promotion</h3>
+        <p>Social media layout for brand awareness.</p>
+      </div>
+      <div class="gallery-item">
+        <img src="images/Lakhiramdairy/insta post.png" alt="Milk Product Post">
+        <h3>Milk Product Design</h3>
+        <p>Creative post highlighting farm-fresh milk.</p>
+      </div>
+    </div>
+
+    <!-- 🌟 REELS & VIDEOS -->
+    <h2 class="section-title">Reels & Promotional Videos</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/Butter Reel.mp4" type="video/mp4"></video>
+        <h3>Butter Reel</h3>
+        <p>Short reel promoting farm-fresh butter.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/butter reels.mp4" type="video/mp4"></video>
+        <h3>Butter Reel 2</h3>
+        <p>Alternative butter product showcase.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/dairy farm reel.mp4" type="video/mp4"></video>
+        <h3>Dairy Farm Reel</h3>
+        <p>Behind-the-scenes look at the dairy farm.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/ghee reel.mp4" type="video/mp4"></video>
+        <h3>Ghee Reel</h3>
+        <p>Highlighting the purity of homemade ghee.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/lakhiram insta reel.mp4" type="video/mp4"></video>
+        <h3>Instagram Reel</h3>
+        <p>Quick highlight reel for promotions.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/Lakhiram Lassi Comming Soon.mp4" type="video/mp4"></video>
+        <h3>Lassi Coming Soon</h3>
+        <p>Teaser reel announcing new lassi product.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/Lakhiram lassi_6.mp4" type="video/mp4"></video>
+        <h3>Lassi Reel 2</h3>
+        <p>Another creative reel showcasing lassi.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/lassi reel.mp4" type="video/mp4"></video>
+        <h3>Lassi Reel 3</h3>
+        <p>Engaging clip for lassi launch.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/Organic Products. REEL.mp4" type="video/mp4"></video>
+        <h3>Organic Products Reel</h3>
+        <p>Showcasing Lakhiram’s organic dairy products.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/reel yogurt.mp4" type="video/mp4"></video>
+        <h3>Yogurt Reel</h3>
+        <p>Highlighting creamy yogurt freshness.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/reel.mp4" type="video/mp4"></video>
+        <h3>Promo Reel</h3>
+        <p>General promotional reel for social media.</p>
+      </div>
+      <div class="gallery-item">
+        <video controls><source src="images/Lakhiramdairy/vedio lakhiram.mp4" type="video/mp4"></video>
+        <h3>Full Brand Video</h3>
+        <p>Complete branding video presentation.</p>
+      </div>
+    </div>
+
+    <div class="back-btn">
+      <a href="index.html" class="btn">← Back to Portfolio</a>
+    </div>
+
+  </main>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <div class="footer-content">
+      <p class="footer-tagline">Thank you for exploring Lakhiram Dairy Farm!</p>
+
+      <div class="footer-links">
+        <a href="index.html#about">About</a> |
+        <a href="index.html#notable">Projects</a> |
+        <a href="index.html#technical">Tech</a> |
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://linkedin.com/in/shreya-gupta-756363231" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://instagram.com/exploreindia" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/919131648921" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+
+      <a href="#top" class="back-to-top">↑ Back to Top</a>
+      <p class="copyright">&copy; <span id="year"></span> Shreya Gupta. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
